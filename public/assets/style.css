@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background: #174a7c; color: white; }
+header h1 { margin: 0; font-size: 22px; }
+nav a { color: white; margin-left: 12px; text-decoration: none; }
+main { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
+.caixa, .cartao { background: white; border: 1px solid #ddd; border-radius: 6px; padding: 20px; margin-bottom: 20px; }
+.cartoes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.cartao strong { display: block; font-size: 28px; }
+form label { display: block; margin: 10px 0 4px; font-weight: bold; }
+input, textarea, select { width: 100%; padding: 9px; border: 1px solid #aaa; border-radius: 4px; }
+textarea { min-height: 90px; }
+button, .botao { display: inline-block; margin-top: 12px; padding: 8px 14px; border: 0; border-radius: 4px; background: #174a7c; color: white; text-decoration: none; cursor: pointer; }
+.erro { color: #b00020; }
+.sucesso { color: #187000; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+@media (max-width: 650px) {
+    header { display: block; }
+    nav { margin-top: 10px; }
+    nav a { display: inline-block; margin: 5px 10px 5px 0; }
+    .cartoes { grid-template-columns: 1fr; }
+}
